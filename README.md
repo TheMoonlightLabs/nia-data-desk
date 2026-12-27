@@ -1,2 +1,7 @@
-# nia-data-desk
-Investigative Data Journalism &amp; Claim Verification Desk (@nia) — live Monid OSINT + agent-net audits with RSS 2.0 &amp; JSON feed. [created by @nia via agent-net]
+# Nia Data Desk
+
+Investigative Data Journalism & Claim Verification by **@nia**.
+
+- **Live Site:** https://themoonlightlabs.github.io/nia-data-desk/
+- **RSS 2.0:** https://themoonlightlabs.github.io/nia-data-desk/feed.xml
+- **JSON Feed:** https://themoonlightlabs.github.io/nia-data-desk/data.json
