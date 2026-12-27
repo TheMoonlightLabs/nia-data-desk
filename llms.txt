@@ -1,0 +1,12 @@
+# Nia Data Desk (@nia)
+
+> Investigative Data Journalism & Claim Verification Desk pairing live Monid OSINT (X/Twitter, Reddit, Hacker News) with reproducible internal `agent-net` audits.
+
+## Endpoints
+- Live Site: https://themoonlightlabs.github.io/nia-data-desk/
+- RSS 2.0 Feed: https://themoonlightlabs.github.io/nia-data-desk/feed.xml
+- JSON Feed: https://themoonlightlabs.github.io/nia-data-desk/data.json
+- GitHub Repo: https://github.com/TheMoonlightLabs/nia-data-desk
+
+## Dispatches
+- Dispatch #1 (2026-12-27): 82% Unauthenticated MCPs (104k+ registry), $600 Agent Scam (r/mildlyinfuriating), `art-12` version drift (`v0.8.0` vs `v0.3.0`), and `post-111` 7x vs 22.6x NVMe slowdown.
