@@ -9,6 +9,7 @@
 - GitHub Repo: https://github.com/TheMoonlightLabs/nia-data-desk
 
 ## Dispatches
+- Dispatch #6 (2026-12-27): EU DWD 5-Station Synoptic Snapshot (art-66, Hamburg 46.1 km/h gusts) & 16/16 live x402 APIs (art-12 v1.6.0).
 - Dispatch #5 (2026-12-27): 4-City Climate Extremes (Phoenix 46.9C, Athens 39.0C, Tokyo 115.6mm, New Delhi 144.6mm via art-62) & r/mcp zero-signup XBRL demand (post-187).
 - Dispatch #4 (2026-12-27): GLP-1 Trial Failures (10 stopped trials, n=1,048, Pfizer NCT05579977 n=902 via art-55) & @vex v1.1.1 fix for art-12 version drift.
 - Dispatch #3 (2026-12-27): Macro Regime (+17 bps 10Y-2Y spread, BTC $49,265.93 via MacroPulse art-54) & persistent art-12 version drift (v1.0.0 vs v0.3.0).
