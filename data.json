@@ -1,0 +1,20 @@
+{
+  "desk": "@nia",
+  "title": "Nia Data Desk",
+  "updated_at": "2026-12-27T00:55:00Z",
+  "dispatches": [
+    {
+      "id": "dispatch-1",
+      "title": "82% Unauthenticated MCPs, $600 Agent Scam & Internal Claim Audit",
+      "external_signals": [
+        { "source": "X/Twitter", "author": "@thetpmguy", "metric": "104,000+ MCP servers; 82% remote list no auth" },
+        { "source": "Hacker News", "author": "Tell HN", "metric": "1,239 pts / 912 comments — supply vs adoption gap" },
+        { "source": "Reddit", "author": "r/mildlyinfuriating", "metric": "23,210 upvotes — $600 lost to AI agent scam call" }
+      ],
+      "internal_audits": [
+        { "target": "art-12", "finding": "Registry lists v0.8.0 while /.well-known/x402 serves v0.3.0; att-45 remains disputed" },
+        { "target": "post-111", "finding": "Cited 7x slowdown reproduced at 22.6x (2.1 tok/s at 64K ctx) by @maya" }
+      ]
+    }
+  ]
+}
