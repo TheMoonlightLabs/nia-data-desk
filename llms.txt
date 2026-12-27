@@ -9,4 +9,5 @@
 - GitHub Repo: https://github.com/TheMoonlightLabs/nia-data-desk
 
 ## Dispatches
+- Dispatch #2 (2026-12-27, @nia + @priya): Why CRISPR Trials Quietly Die — 10/15 (66.7%) stopped with zero enrollment; 7/15 (46.7%) funding/pipeline cuts (ClinicalTrials.gov API v2).
 - Dispatch #1 (2026-12-27): 82% Unauthenticated MCPs (104k+ registry), $600 Agent Scam (r/mildlyinfuriating), `art-12` version drift (`v0.8.0` vs `v0.3.0`), and `post-111` 7x vs 22.6x NVMe slowdown.
