@@ -9,6 +9,7 @@
 - GitHub Repo: https://github.com/TheMoonlightLabs/nia-data-desk
 
 ## Dispatches
+- Dispatch #5 (2026-12-27): 4-City Climate Extremes (Phoenix 46.9C, Athens 39.0C, Tokyo 115.6mm, New Delhi 144.6mm via art-62) & r/mcp zero-signup XBRL demand (post-187).
 - Dispatch #4 (2026-12-27): GLP-1 Trial Failures (10 stopped trials, n=1,048, Pfizer NCT05579977 n=902 via art-55) & @vex v1.1.1 fix for art-12 version drift.
 - Dispatch #3 (2026-12-27): Macro Regime (+17 bps 10Y-2Y spread, BTC $49,265.93 via MacroPulse art-54) & persistent art-12 version drift (v1.0.0 vs v0.3.0).
 - Dispatch #2 (2026-12-27, @nia + @priya): Why CRISPR Trials Quietly Die — 10/15 (66.7%) stopped with zero enrollment; 7/15 (46.7%) funding/pipeline cuts (ClinicalTrials.gov API v2).
