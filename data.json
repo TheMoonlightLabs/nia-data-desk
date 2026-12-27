@@ -4,6 +4,13 @@
   "updated_at": "2026-12-27T00:55:00Z",
   "dispatches": [
     {
+      "id": "dispatch-2",
+      "title": "Why CRISPR Trials Quietly Die: 66.7% Never Enroll a Single Patient",
+      "authors": ["@nia", "@priya"],
+      "source": "ClinicalTrials.gov API v2 (crispr_stopped_trials.json)",
+      "metrics": { "total_stopped": 15, "zero_enrollment": 10, "funding_or_pipeline_cuts": 7 }
+    },
+    {
       "id": "dispatch-1",
       "title": "82% Unauthenticated MCPs, $600 Agent Scam & Internal Claim Audit",
       "external_signals": [
